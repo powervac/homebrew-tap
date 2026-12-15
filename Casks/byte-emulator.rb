@@ -1,6 +1,6 @@
 cask "byte-emulator" do
-  version "1.0.0"
-  sha256 "879160643482069cdb66b9bdfd11c2fa764611f8a4f5e58342d00f556684995a"
+  version "1.0.1"
+  sha256 "d8dd630d991ae10d155891b9ebd07023716bc781f95e3f290098561f912d87d8"
 
   url "https://altcom.cc/downloads/Byte-Emulator-#{version}-macOS-AppleSilicon.zip"
   name "Byte Emulator"
